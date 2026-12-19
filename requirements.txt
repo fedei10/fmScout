@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+joblib
+mlflow
+streamlit
+jupyterlab
+ipykernel
+pytest
+ruff
+python-dotenv
+pyyaml
