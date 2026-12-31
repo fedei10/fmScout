@@ -1,0 +1,73 @@
+{
+  "task": "scouting",
+  "selected": "advanced",
+  "sha256": "6dc08b988c77f726c55c2cf984a401927072bbeb7a19f88cf40749d78279793e",
+  "seed": 42,
+  "models": {
+    "baseline": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90"
+      ],
+      "params": {
+        "metric": "cosine",
+        "scaler": "robust",
+        "k": 10
+      },
+      "best_params": {
+        "weights": {},
+        "preset": "equal"
+      },
+      "metrics": {
+        "cv_mean": 0.23221443231806038,
+        "cv_std": 0.012558028371579866,
+        "training_seconds": 0.17313075700076297,
+        "mrr": 0.20168632778446802,
+        "recall_at_1": 0.08641975308641975,
+        "recall_at_5": 0.2839506172839506,
+        "recall_at_10": 0.4567901234567901,
+        "shared": 3.246913580246914,
+        "overlap": 0.32469135802469135,
+        "jaccard": 0.21031749531921531
+      }
+    },
+    "advanced": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90",
+        "pass_accuracy_pct",
+        "key_passes_p90",
+        "successful_dribbles_p90",
+        "interceptions_p90",
+        "aerials_won_p90",
+        "ball_recoveries_p90",
+        "completed_crosses_p90",
+        "clearances_p90",
+        "completed_final_third_passes_p90"
+      ],
+      "params": {
+        "metric": "cosine",
+        "scaler": "standard",
+        "k": 10
+      },
+      "best_params": {
+        "weights": {},
+        "preset": "equal"
+      },
+      "metrics": {
+        "cv_mean": 0.6101643576675155,
+        "cv_std": 0.029795088157975724,
+        "training_seconds": 0.32027703700077836,
+        "mrr": 0.5857831064018436,
+        "recall_at_1": 0.4506172839506173,
+        "recall_at_5": 0.7345679012345679,
+        "recall_at_10": 0.8271604938271605,
+        "shared": 3.246913580246914,
+        "overlap": 0.32469135802469135,
+        "jaccard": 0.21031749531921531
+      }
+    }
+  }
+}

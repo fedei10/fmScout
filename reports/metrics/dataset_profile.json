@@ -1,0 +1,101 @@
+{
+  "sha256": "6dc08b988c77f726c55c2cf984a401927072bbeb7a19f88cf40749d78279793e",
+  "rows": 2653,
+  "unique": 1845,
+  "missing": {
+    "player_id": 0,
+    "season": 0,
+    "player": 0,
+    "team": 0,
+    "league": 0,
+    "nation": 0,
+    "age": 0,
+    "positions": 0,
+    "primary_position": 0,
+    "minutes": 0,
+    "goals": 0,
+    "assists": 0,
+    "pass_accuracy_pct": 0,
+    "passes_p90": 0,
+    "key_passes_p90": 0,
+    "successful_dribbles_p90": 0,
+    "tackles_p90": 0,
+    "interceptions_p90": 0,
+    "aerials_won_p90": 0,
+    "ball_recoveries_p90": 0,
+    "shots_p90": 0,
+    "completed_crosses_p90": 0,
+    "clearances_p90": 0,
+    "completed_final_third_passes_p90": 0
+  },
+  "duplicates": 0,
+  "duplicate_keys": 0,
+  "types": {
+    "player_id": "int64",
+    "season": "str",
+    "player": "str",
+    "team": "str",
+    "league": "str",
+    "nation": "str",
+    "age": "int64",
+    "positions": "str",
+    "primary_position": "str",
+    "minutes": "int64",
+    "goals": "int64",
+    "assists": "int64",
+    "pass_accuracy_pct": "float64",
+    "passes_p90": "float64",
+    "key_passes_p90": "float64",
+    "successful_dribbles_p90": "float64",
+    "tackles_p90": "float64",
+    "interceptions_p90": "float64",
+    "aerials_won_p90": "float64",
+    "ball_recoveries_p90": "float64",
+    "shots_p90": "float64",
+    "completed_crosses_p90": "float64",
+    "clearances_p90": "float64",
+    "completed_final_third_passes_p90": "float64"
+  },
+  "returning": 808,
+  "eligible": 808,
+  "earlier_only": 511,
+  "later_only": 526,
+  "changes": {
+    "team": 152,
+    "league": 67,
+    "primary_position": 69,
+    "player": 0
+  },
+  "classes": {
+    "2024/25": {
+      "DF": 490,
+      "FW": 185,
+      "MF": 644
+    },
+    "2025/26": {
+      "DF": 486,
+      "FW": 204,
+      "MF": 644
+    }
+  },
+  "leagues": {
+    "2024/25": {
+      "ENG-Premier League": 280,
+      "ESP-La Liga": 282,
+      "FRA-Ligue 1": 237,
+      "GER-Bundesliga": 240,
+      "ITA-Serie A": 280
+    },
+    "2025/26": {
+      "ENG-Premier League": 292,
+      "ESP-La Liga": 291,
+      "FRA-Ligue 1": 222,
+      "GER-Bundesliga": 246,
+      "ITA-Serie A": 283
+    }
+  },
+  "median_minutes_by_return": {
+    "false": 1633.0,
+    "true": 2119.0
+  }
+}

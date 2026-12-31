@@ -1,0 +1,235 @@
+{
+  "task": "regression",
+  "selected": "forest_regressor",
+  "sha256": "6dc08b988c77f726c55c2cf984a401927072bbeb7a19f88cf40749d78279793e",
+  "seed": 42,
+  "models": {
+    "persistence": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90",
+        "pass_accuracy_pct",
+        "key_passes_p90",
+        "successful_dribbles_p90",
+        "interceptions_p90",
+        "aerials_won_p90",
+        "ball_recoveries_p90",
+        "completed_crosses_p90",
+        "clearances_p90",
+        "completed_final_third_passes_p90",
+        "age",
+        "minutes",
+        "primary_position",
+        "goals_p90",
+        "assists_p90"
+      ],
+      "params": {},
+      "best_params": {},
+      "metrics": {
+        "cv_mean": 0.1199685043321757,
+        "cv_std": 0.004355610531926038,
+        "training_seconds": 0.09370726699853549,
+        "mae": 0.11843452587529155,
+        "rmse": 0.16814774157972348,
+        "r2": 0.40857818507571,
+        "median_ae": 0.0818394192485285
+      }
+    },
+    "linear": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90",
+        "pass_accuracy_pct",
+        "key_passes_p90",
+        "successful_dribbles_p90",
+        "interceptions_p90",
+        "aerials_won_p90",
+        "ball_recoveries_p90",
+        "completed_crosses_p90",
+        "clearances_p90",
+        "completed_final_third_passes_p90",
+        "age",
+        "minutes",
+        "primary_position",
+        "goals_p90",
+        "assists_p90"
+      ],
+      "params": {
+        "copy_X": true,
+        "fit_intercept": true,
+        "n_jobs": null,
+        "positive": false,
+        "tol": 1e-06
+      },
+      "best_params": {},
+      "metrics": {
+        "cv_mean": 0.10105125982250615,
+        "cv_std": 0.0051444634681694435,
+        "training_seconds": 0.06193963600162533,
+        "mae": 0.09605209651515265,
+        "rmse": 0.12936465913204512,
+        "r2": 0.6499367185583833,
+        "median_ae": 0.07168765557654007
+      }
+    },
+    "ridge": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90",
+        "pass_accuracy_pct",
+        "key_passes_p90",
+        "successful_dribbles_p90",
+        "interceptions_p90",
+        "aerials_won_p90",
+        "ball_recoveries_p90",
+        "completed_crosses_p90",
+        "clearances_p90",
+        "completed_final_third_passes_p90",
+        "age",
+        "minutes",
+        "primary_position",
+        "goals_p90",
+        "assists_p90"
+      ],
+      "params": {
+        "alpha": 100,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+      },
+      "best_params": {
+        "model__alpha": 100
+      },
+      "metrics": {
+        "cv_mean": 0.10049840281521764,
+        "cv_std": 0.004936198456269951,
+        "training_seconds": 0.12657438300084323,
+        "mae": 0.09541988772534876,
+        "rmse": 0.1278451737360917,
+        "r2": 0.6581119368907322,
+        "median_ae": 0.06582176371978177
+      }
+    },
+    "forest_regressor": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90",
+        "pass_accuracy_pct",
+        "key_passes_p90",
+        "successful_dribbles_p90",
+        "interceptions_p90",
+        "aerials_won_p90",
+        "ball_recoveries_p90",
+        "completed_crosses_p90",
+        "clearances_p90",
+        "completed_final_third_passes_p90",
+        "age",
+        "minutes",
+        "primary_position",
+        "goals_p90",
+        "assists_p90"
+      ],
+      "params": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 150,
+        "n_jobs": null,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "best_params": {
+        "model__max_features": 1.0,
+        "model__min_samples_leaf": 10,
+        "model__n_estimators": 150
+      },
+      "metrics": {
+        "cv_mean": 0.09965066650185668,
+        "cv_std": 0.0053581423880959345,
+        "training_seconds": 3.116634358000738,
+        "mae": 0.09452511103100784,
+        "rmse": 0.12847341241460006,
+        "r2": 0.654743565017514,
+        "median_ae": 0.06937406788623796
+      }
+    },
+    "boosting": {
+      "features": [
+        "shots_p90",
+        "passes_p90",
+        "tackles_p90",
+        "pass_accuracy_pct",
+        "key_passes_p90",
+        "successful_dribbles_p90",
+        "interceptions_p90",
+        "aerials_won_p90",
+        "ball_recoveries_p90",
+        "completed_crosses_p90",
+        "clearances_p90",
+        "completed_final_third_passes_p90",
+        "age",
+        "minutes",
+        "primary_position",
+        "goals_p90",
+        "assists_p90"
+      ],
+      "params": {
+        "alpha": 0.9,
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_depth": 2,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "best_params": {
+        "model__learning_rate": 0.05,
+        "model__max_depth": 2,
+        "model__n_estimators": 100
+      },
+      "metrics": {
+        "cv_mean": 0.10114851051259757,
+        "cv_std": 0.004468463546091177,
+        "training_seconds": 1.0876621349998459,
+        "mae": 0.1005861593796327,
+        "rmse": 0.13718259619100903,
+        "r2": 0.6063472426851944,
+        "median_ae": 0.07363197463943275
+      }
+    }
+  }
+}
