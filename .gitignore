@@ -16,3 +16,6 @@ data/raw/
 data/interim/
 data/processed/
 venv/
+*.egg-info/
+build/
+.streamlit/secrets.toml

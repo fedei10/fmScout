@@ -1,0 +1,19 @@
+performance:
+  - shots_p90
+  - passes_p90
+  - tackles_p90
+  - pass_accuracy_pct
+  - key_passes_p90
+  - successful_dribbles_p90
+  - interceptions_p90
+  - aerials_won_p90
+  - ball_recoveries_p90
+  - completed_crosses_p90
+  - clearances_p90
+  - completed_final_third_passes_p90
+baseline: [shots_p90, passes_p90, tackles_p90]
+regression_extra: [age, minutes, primary_position, goals_p90, assists_p90]
+weights:
+  equal: {}
+  attacking: {shots_p90: 2, key_passes_p90: 2, successful_dribbles_p90: 2}
+  defensive: {tackles_p90: 2, interceptions_p90: 2, clearances_p90: 2}

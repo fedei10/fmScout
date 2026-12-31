@@ -1,0 +1,17 @@
+logistic:
+  alpha: [10, 1, 0.1]
+  class_weight: [null, balanced]
+forest_classifier:
+  n_estimators: [150]
+  min_samples_leaf: [1, 4]
+  class_weight: [null, balanced]
+ridge:
+  alpha: [1, 10, 100]
+forest_regressor:
+  n_estimators: [150]
+  min_samples_leaf: [3, 10]
+  max_features: [0.6, 1.0]
+boosting:
+  n_estimators: [50, 100]
+  learning_rate: [0.05]
+  max_depth: [1, 2]

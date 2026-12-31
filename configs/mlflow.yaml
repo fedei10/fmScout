@@ -1,0 +1,6 @@
+database: mlflow.db
+artifacts: mlartifacts
+experiments:
+  classification: Football_Position_Classification
+  scouting: Football_Player_Scouting
+  regression: Football_Performance_Regression
