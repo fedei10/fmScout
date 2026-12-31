@@ -1,0 +1,10 @@
+.block-container{max-width:1320px;padding-top:3.2rem;padding-bottom:4rem}
+h1,h2,h3{letter-spacing:-.035em;font-weight:680}
+[data-testid="stMetric"]{border-top:2px solid #37d6a1;padding:12px 16px;background:#10253a;border-radius:3px 3px 10px 10px}
+[data-testid="stMetricValue"]{font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+[data-testid="stSidebar"]{background:#0d2033}
+[data-testid="stSidebar"] [role="radiogroup"] label{padding:.45rem .4rem}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked){background:#153f42;border-radius:6px;color:#57efba}
+.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:-.055em;font-size:1.9rem;margin:0 0 1rem}
+.brand svg{width:38px;height:42px}
+@media(max-width:640px){.block-container{padding:3.6rem 1.1rem 2rem}h1{font-size:1.9rem}}
